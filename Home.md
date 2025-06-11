@@ -39,16 +39,15 @@ After submitting the form, you will see a confirmation screen displaying your ne
 
 ### Step 4: Input Your API Key
 
-1. Locate where your application or service asks for a Last.fm API key.  
-2. Paste the **API key** (not the shared secret unless specifically requested) into the appropriate field.
-3. Save your settings.
+1. Go back to the page.  
+2. Paste the **API key** into the appropriate field.
 
 ---
 
 #### Additional Notes
 
 - Keep your API key and shared secret secure.
-- If you lose your key, you can view your API accounts at [your Last.fm API account page](https://www.last.fm/api/accounts).
+- **__If you lose your key, you can view your API accounts at [your Last.fm API account page](https://www.last.fm/api/accounts).__**
 - For more information, consult the [Last.fm API documentation](https://www.last.fm/api/intro).
 
 ---
