@@ -44,12 +44,4 @@ After submitting the form, you will see a confirmation screen displaying your ne
 
 ---
 
-#### Additional Notes
-
-- Keep your API key and shared secret secure.
-- **__If you lose your key, you can view your API accounts at [your Last.fm API account page](https://www.last.fm/api/accounts).__**
-- For more information, consult the [Last.fm API documentation](https://www.last.fm/api/intro).
-
----
-
-By following these steps, you will be able to generate and use a Last.fm API key in your application.
+#### If you lose your key, you can view your API accounts at [your Last.fm API account page](https://www.last.fm/api/accounts).
